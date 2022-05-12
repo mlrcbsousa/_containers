@@ -1,0 +1,10 @@
+ft_containers
+stl_containers
+intra_containers
+Makefile.tmp
+objs
+.vscode
+rbt
+tests
+!srcs/tests
+!includes/tests
